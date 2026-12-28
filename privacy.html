@@ -13,41 +13,70 @@
         <p class="subtitle">Fineza for iOS</p>
 
         <div class="highlight">
-            <p>This policy describes how Fineza handles your information. The app works with the minimum data it needs to do its job, and keeps that data on your device.</p>
+        <p>This policy describes what Fineza ("Fineza AI" on the App Store, "the app") does with your information. The app is made by Andrew Kozlowskiy ("the developer", "we"), an independent developer.</p>
+        <p>In short: your ledger is kept on your device. Fineza has no account to create, no analytics, no advertising and no server of its own, so we do not receive your ledger. The app does ask a few public services for exchange rates, and, if you watch a crypto wallet, for its balance, its history and coin prices. Each of them is named below.</p>
         </div>
 
-        <h2>What Fineza stores</h2>
-        <p>Your ledger — amounts, dates, merchants, categories, notes and account names — is stored in Fineza's own container on this device. It is included in your device backup if you have one enabled, under your own Apple Account.</p>
-
-        <h2>Documents you keep</h2>
-        <p>Receipts, invoices and other papers you keep in Fineza are stored as files in the app's own container on this device, alongside the ledger, and travel only in your own device backup. They leave the device only when you yourself share them — a document, or an exported archive of a period. Scheduled reminders about a period's papers are local notifications, shown only if you turn them on for a tag; nothing is exported or sent automatically.</p>
-
-        <h2>Watching a crypto wallet</h2>
-        <p>If you watch a wallet address, Fineza holds the address and nothing else — no keys, and no ability to move funds. To show the balance and its history, the address is sent to public blockchain services, and current prices are fetched from a public price service. A blockchain is public information; still, the address is the one piece of your information that leaves the device this way, and removing the watched account stops it.</p>
-
-        <h2>Payments your automations hand over</h2>
-        <p>If you set up a Shortcuts automation that gives Fineza a contactless payment from Wallet, or the text of a payment notification from your card's app, Shortcuts hands it over on this device and Fineza keeps only the payment it reads from it — the amount, the currency, the shop and the card's name. The notification text is not kept, nothing is sent anywhere, and Fineza sees no notification you have not pointed an automation at. If nothing could be read, the text is kept on the device under Settings → What the trigger sent so you can see why.</p>
+        <h2>What Fineza stores on your device</h2>
+        <ul>
+            <li>your ledger: amounts, currencies, dates, shops, categories, tags, notes, wallet names and balances;</li>
+            <li>your budgets, and your debts and shared bills with the names you enter for people;</li>
+            <li>the receipts, invoices and other papers you keep, as files;</li>
+            <li>the names of cards that your automations report, and the rules Fineza learns when you correct a category;</li>
+            <li>the addresses of crypto wallets you watch, the exchange rates and prices the app has downloaded, and your settings.</li>
+        </ul>
+        <p>All of it sits in the app's own storage on this device, which it shares only with its own widgets. If you back up the device, to iCloud or to a computer, it is part of that backup, under your own Apple Account. Widgets and notifications can show amounts and shop names on your Home Screen or Lock Screen, but only if you add the widgets and allow the notifications.</p>
 
         <h2>Voice entry</h2>
-        <p>When you add an expense by speaking, the audio is transcribed by iOS on this device and the text is read on this device to work out the amount, merchant and category. The recording is used for that moment and is not kept.</p>
+        <p>The microphone is on only while you dictate. iOS turns your speech into text on this device, and the text is read on this device, with Apple's on-device language model where it is available, to work out the amount, the shop and the category. The recording is not kept and is not sent anywhere. Before a language is used for the first time, iOS may download its speech model from Apple.</p>
 
-        <h2>Who else is involved</h2>
-        <p>Nobody, unless you use a feature that reaches out. Watching a wallet involves the public blockchain services and the price service described above. Everything Fineza itself holds sits on your device.</p>
+        <h2>Receipts and other papers</h2>
+        <p>Fineza uses the camera, a photo or a file only when you photograph or choose one. The text is read on this device. A photo taken to read a receipt is not kept unless you turn on Settings → Keep receipt photos. A paper you choose to keep is stored as a file until you delete it.</p>
+        <p>Papers leave the device only when you share one or export an archive yourself. Reminders about a period's papers are local notifications for the tags you set a schedule on; nothing is exported or sent automatically.</p>
 
-        <h2>Your choices</h2>
-        <p>You can export your ledger to CSV, export a period's documents as an archive, erase all transactions, and remove a watched wallet — all from within the app. Deleting the app removes the ledger and every document it stored on your device.</p>
+        <h2>Payments your automations hand over</h2>
+        <p>You can set up a Shortcuts automation that gives Fineza a contactless payment from Wallet, or the text of a payment notification from your card's app. Shortcuts hands it over on this device, and Fineza sees no notification that you have not pointed an automation at.</p>
+        <p>From it Fineza keeps the payment: the amount, the currency, the shop, the time, and the name or last digits of the card. The text of a notification is not kept once its payment is filed. If a payment could not be filed, or its time could not be used, what arrived is kept on this device so that you can see why. The same goes for anything you send to the app's diagnostic action. The last 20 such records are under Settings → Payments that file themselves → What the trigger sent, where you can clear them. None of this is sent anywhere.</p>
+
+        <h2>Siri and Shortcuts</h2>
+        <p>If you use Siri to add an expense or to ask about your spending, Apple handles the request under its own privacy policy. Fineza receives it, and answers it, on your device.</p>
+
+        <h2>What Fineza asks for over the internet</h2>
+        <p>Fineza has no server of its own. It asks these public services directly from your device:</p>
+        <ul>
+            <li><strong>European Central Bank</strong> (ecb.europa.eu): reference exchange rates, usually no more than twice a day. The request says nothing about you.</li>
+            <li><strong>National Bank of Georgia</strong> (nbg.gov.ge): official rates for currencies the European Central Bank does not publish, such as the lari. The app asks only if you have payments in such a currency, and the request carries the dates of those payments. It does not carry an amount, a shop or a currency.</li>
+            <li><strong>TronGrid</strong> (trongrid.io): only if you watch a Tron address. It receives the address and returns its balance and transfers.</li>
+            <li><strong>Blockscout</strong> (eth.blockscout.com): only if you watch an Ethereum address. It receives the address and returns its balance and transfers.</li>
+            <li><strong>CoinGecko</strong> (coingecko.com): only if you watch a crypto wallet. It receives the names of the coins those wallets hold and your main currency, and returns prices.</li>
+        </ul>
+        <p>Like any website, each of these services sees your IP address and the technical details that iOS adds to a request: the app's name and version, the system version and your device's language. The services handle this under their own privacy policies, and some of them are outside the European Union. Fineza does not send them your name, an e-mail address, an identifier, or anything from your ledger beyond what is listed above.</p>
+        <p>Exchange rates are on unless you turn them off in Settings → Count other currencies. The requests about a crypto wallet stop when you delete that wallet from the app.</p>
+
+        <h2>Watching a crypto wallet</h2>
+        <p>Fineza holds only the address of a wallet you watch. It has no keys and cannot move funds. A blockchain is public, but a service that receives an address together with your IP address could connect the two, so watch an address only if you are comfortable with that.</p>
+        <p>If you enter your own TronGrid API key, it is stored in this device's Keychain and sent only to TronGrid with those requests. To remove it, clear the field: iOS can keep Keychain items after an app is deleted.</p>
+
+        <h2>What we receive</h2>
+        <p>We do not sell or share your data, do not track you, and use no analytics, advertising or other third-party code in the app.</p>
+        <p>If you have agreed in the iOS settings to share analytics with app developers, Apple may give us crash reports and combined usage figures for the app. They describe how the app ran, not what is in your ledger.</p>
+        <p>If you write to us, we receive your e-mail address and what you wrote. We use them only to answer you, and delete the correspondence when you ask. The legal basis is our legitimate interest in answering you (Article 6(1)(f) GDPR).</p>
+
+        <h2>Your choices and rights</h2>
+        <p>In the app you can correct any entry, export the ledger as a CSV file, export papers as an archive, delete a paper or a wallet, and erase all transactions or all accounts in Settings → Sample data and erasing. Erasing the transactions leaves your papers, budgets, debts and tags in place. Deleting the app removes everything it stored on the device, except a TronGrid key you did not clear. Copies in your device backups stay until you delete those backups.</p>
+        <p>Your ledger is not on our side, so we cannot see it, restore it or delete it for you. For anything we do hold, such as an e-mail you sent, you can ask us for a copy, a correction or deletion, or object to our using it. You can also complain to the data protection authority of your country.</p>
 
         <h2>Children</h2>
         <p>Fineza is a personal budgeting tool intended for adults managing their own money.</p>
 
         <h2>Changes</h2>
-        <p>If this policy changes, the updated text will appear here and on the website, with a new effective date.</p>
+        <p>If this policy changes, the updated text will appear in the app and on the website, with a new effective date.</p>
 
         <h2>Contact</h2>
         <p>Questions are welcome at <a href="mailto:kozlovskyaid@icloud.com">kozlovskyaid@icloud.com</a>.</p>
 
         <div class="footer">
-            <p>Effective date: November 21, 2026</p>
+            <p>Effective date: December 29, 2026</p>
             <p><a href="index.html">Back to Home</a> | <a href="terms.html">Terms of Use</a> | <a href="support.html">Support</a></p>
         </div>
     </div>

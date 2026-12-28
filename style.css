@@ -135,3 +135,4 @@ ul { padding-left: 20px; }
     margin: 22px 0;
 }
 .highlight p { margin: 0; font-weight: 500; }
+.highlight p + p { margin-top: 12px; }
