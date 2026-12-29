@@ -23,6 +23,7 @@
             <li>your budgets, and your debts and shared bills with the names you enter for people;</li>
             <li>the receipts, invoices and other papers you keep, as files;</li>
             <li>the names of cards that your automations report, and the rules Fineza learns when you correct a category;</li>
+            <li>what a bank statement you import says about a payment: the place, the last digits of the card, and the account numbers of your wallet and of the person you paid or were paid by;</li>
             <li>the addresses of crypto wallets you watch, the exchange rates and prices the app has downloaded, and your settings.</li>
         </ul>
         <p>All of it sits in the app's own storage on this device, which it shares only with its own widgets. If you back up the device, to iCloud or to a computer, it is part of that backup, under your own Apple Account. Widgets and notifications can show amounts and shop names on your Home Screen or Lock Screen, but only if you add the widgets and allow the notifications.</p>
@@ -45,7 +46,7 @@
         <p>Fineza has no server of its own. It asks these public services directly from your device:</p>
         <ul>
             <li><strong>European Central Bank</strong> (ecb.europa.eu): reference exchange rates, usually no more than twice a day. The request says nothing about you.</li>
-            <li><strong>National Bank of Georgia</strong> (nbg.gov.ge): official rates for currencies the European Central Bank does not publish, such as the lari. The app asks only if you have payments in such a currency, and the request carries the dates of those payments. It does not carry an amount, a shop or a currency.</li>
+            <li><strong>National Bank of Georgia</strong> (nbg.gov.ge): official rates for currencies the European Central Bank does not publish, such as the lari. The app asks only if you have payments or a wallet in such a currency, and the request carries the dates of those payments and, for a wallet, today's date. It does not carry an amount, a shop or a currency.</li>
             <li><strong>TronGrid</strong> (trongrid.io): only if you watch a Tron address. It receives the address and returns its balance and transfers.</li>
             <li><strong>Blockscout</strong> (eth.blockscout.com): only if you watch an Ethereum address. It receives the address and returns its balance and transfers.</li>
             <li><strong>CoinGecko</strong> (coingecko.com): only if you watch a crypto wallet. It receives the names of the coins those wallets hold and your main currency, and returns prices.</li>
